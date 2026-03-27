@@ -1,0 +1,236 @@
+{
+  "eval_224": {
+    "classes": [
+      "blur",
+      "low_light"
+    ],
+    "precision": [
+      1.0,
+      1.0
+    ],
+    "recall": [
+      0.96875,
+      1.0
+    ],
+    "f1_score": [
+      0.9841269841269841,
+      1.0
+    ],
+    "support": [
+      128,
+      139
+    ]
+  },
+  "latency": {
+    "224_batch_(16)": 0.43397257328033445,
+    "224_single": 0.02962754011154175,
+    "512_batch_(16)": 2.4020395040512086
+  },
+  "confusion_matrix": {
+    "blur": [
+      [
+        445,
+        0
+      ],
+      [
+        4,
+        124
+      ]
+    ],
+    "low_light": [
+      [
+        434,
+        0
+      ],
+      [
+        0,
+        139
+      ]
+    ],
+    "combined": [
+      [
+        306,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        124,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        139,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "failures": [
+    {
+      "index": 96,
+      "path": "/media/vishnu/Backup/Personal/vehicle-image-quality-classification/data/Blur/Val/blur_images/152_png.rf.bbe7b92256d7666b620bfc3a54198db4.jpg",
+      "true": [
+        1,
+        0
+      ],
+      "pred": [
+        0,
+        0
+      ],
+      "prob": [
+        0.03055170364677906,
+        0.004053388722240925
+      ],
+      "type": "blur"
+    },
+    {
+      "index": 69,
+      "path": "/media/vishnu/Backup/Personal/vehicle-image-quality-classification/data/Blur/Val/blur_images/115_NIKON-D3400-35MM_M_JPG.rf.6d63579c6671c1799cff5d3b2a630259.jpg",
+      "true": [
+        1,
+        0
+      ],
+      "pred": [
+        0,
+        0
+      ],
+      "prob": [
+        0.26304891705513,
+        0.0008901104447431862
+      ],
+      "type": "blur"
+    },
+    {
+      "index": 12,
+      "path": "/media/vishnu/Backup/Personal/vehicle-image-quality-classification/data/Blur/Val/blur_images/9_HUAWEI-P20_M_jpg.rf.d14049d9eb35e817693a5cb970b5c907.jpg",
+      "true": [
+        1,
+        0
+      ],
+      "pred": [
+        0,
+        0
+      ],
+      "prob": [
+        0.58201003074646,
+        0.17288713157176971
+      ],
+      "type": "blur"
+    },
+    {
+      "index": 6,
+      "path": "/media/vishnu/Backup/Personal/vehicle-image-quality-classification/data/Blur/Val/blur_images/90_HONOR-7X_M_jpg.rf.d67e322c302c2979575baf7796ab3dd0.jpg",
+      "true": [
+        1,
+        0
+      ],
+      "pred": [
+        0,
+        0
+      ],
+      "prob": [
+        0.6755051612854004,
+        0.0037906095385551453
+      ],
+      "type": "blur"
+    }
+  ],
+  "edge_cases": [
+    [
+      6,
+      [
+        0.6755051612854004,
+        0.0037906095385551453
+      ]
+    ],
+    [
+      38,
+      [
+        0.7005248665809631,
+        0.0034796688705682755
+      ]
+    ]
+  ],
+  "classification_decision_issues": {
+    "good_rejected": [],
+    "bad_accepted": [
+      {
+        "index": 6,
+        "path": "/media/vishnu/Backup/Personal/vehicle-image-quality-classification/data/Blur/Val/blur_images/90_HONOR-7X_M_jpg.rf.d67e322c302c2979575baf7796ab3dd0.jpg",
+        "true": [
+          1,
+          0
+        ],
+        "pred": [
+          0,
+          0
+        ],
+        "prob": [
+          0.6755051612854004,
+          0.0037906095385551453
+        ],
+        "reason": "blur prob 0.676<threshold; low_light prob 0.004<threshold"
+      },
+      {
+        "index": 12,
+        "path": "/media/vishnu/Backup/Personal/vehicle-image-quality-classification/data/Blur/Val/blur_images/9_HUAWEI-P20_M_jpg.rf.d14049d9eb35e817693a5cb970b5c907.jpg",
+        "true": [
+          1,
+          0
+        ],
+        "pred": [
+          0,
+          0
+        ],
+        "prob": [
+          0.58201003074646,
+          0.17288713157176971
+        ],
+        "reason": "blur prob 0.582<threshold; low_light prob 0.173<threshold"
+      },
+      {
+        "index": 69,
+        "path": "/media/vishnu/Backup/Personal/vehicle-image-quality-classification/data/Blur/Val/blur_images/115_NIKON-D3400-35MM_M_JPG.rf.6d63579c6671c1799cff5d3b2a630259.jpg",
+        "true": [
+          1,
+          0
+        ],
+        "pred": [
+          0,
+          0
+        ],
+        "prob": [
+          0.26304891705513,
+          0.0008901104447431862
+        ],
+        "reason": "blur prob 0.263<threshold; low_light prob 0.001<threshold"
+      },
+      {
+        "index": 96,
+        "path": "/media/vishnu/Backup/Personal/vehicle-image-quality-classification/data/Blur/Val/blur_images/152_png.rf.bbe7b92256d7666b620bfc3a54198db4.jpg",
+        "true": [
+          1,
+          0
+        ],
+        "pred": [
+          0,
+          0
+        ],
+        "prob": [
+          0.03055170364677906,
+          0.004053388722240925
+        ],
+        "reason": "blur prob 0.031<threshold; low_light prob 0.004<threshold"
+      }
+    ]
+  }
+}
