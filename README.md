@@ -19,8 +19,8 @@
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/vishnusaia2610/Vehicle-Image-Quality-Classification.git vehicle-image-quality-classification
-cd vehicle-image-quality-classification
+git clone https://github.com/vishnusaia2610/Vehicle-Image-Quality-Classification.git
+cd Vehicle-Image-Quality-Classification
 ```
 
 ### 2. Create and activate Python virtual environment
